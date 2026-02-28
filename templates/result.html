@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your Fitness Plan</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container result">
+
+    <h1>🔥 Your Personalized Plan</h1>
+
+    <div class="calorie-card">
+        <h3>Maintenance: {{ maintenance }} kcal</h3>
+        <h3 class="fat">🔥 Fat Loss Target: {{ fat_loss }} kcal</h3>
+        <h3 class="bulk">💪 Muscle Gain Target: {{ muscle_gain }} kcal</h3>
+        <h2 class="highlight">🎯 Your Target: {{ target }} kcal</h2>
+    </div>
+
+    <div class="info-card">
+        <h3>📊 BMI: {{ bmi }}</h3>
+    </div>
+
+    <div class="info-card">
+        <h3>🏋️ Workout Type</h3>
+        <p>{{ workout_type }}</p>
+
+        <h3>💪 Workout Plan</h3>
+        <p>{{ workout_plan }}</p>
+    </div>
+
+    <div class="info-card">
+        <h3>🥣 Breakfast</h3>
+        <p>{{ breakfast }}</p>
+
+        <h3>🍛 Lunch</h3>
+        <p>{{ lunch }}</p>
+
+        <h3>🌙 Dinner</h3>
+        <p>{{ dinner }}</p>
+
+        <h3>🍎 Snacks</h3>
+        <p>{{ snacks }}</p>
+    </div>
+
+    <a href="/" class="btn">⬅ Back</a>
+
+</div>
+
+</body>
+</html>

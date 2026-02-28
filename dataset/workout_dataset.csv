@@ -1,0 +1,11 @@
+bmi,goal,time_available,fitness_level,workout_type,workout_plan
+28,0,30,0,Quick_FatBurn,"5 min warmup, 3 rounds: 15 squats, 10 pushups, 20 mountain climbers, 30 sec plank"
+32,0,45,0,Beginner_FatLoss,"10 min walk, 3x bodyweight squats, knee pushups, 1 min plank"
+24,1,60,1,Intermediate_Muscle,"Bench press 3x10, squats 3x12, deadlift 3x8, shoulder press"
+22,1,45,0,Beginner_Muscle,"Pushups 3x12, squats 3x15, resistance band curls"
+30,0,20,1,Quick_FatBurn,"HIIT: 30 sec jumping jacks, 30 sec burpees, 30 sec plank, repeat 4 rounds"
+26,1,60,2,Advanced_Muscle,"Heavy squats 4x8, deadlifts 4x6, pullups 4x10"
+29,0,30,1,Intermediate_FatLoss,"Brisk walk 10 min, lunges 3x12, pushups 3x10, plank 45 sec"
+31,0,60,0,Beginner_FatLoss,"Cycling 15 min, squats 3x10, wall pushups, stretching"
+23,1,45,1,Intermediate_Muscle,"Incline bench 3x10, barbell row 3x10, bicep curls 3x12"
+27,0,30,0,Quick_FatBurn,"Jump rope 2 min, burpees 3x12, mountain climbers 3x20"

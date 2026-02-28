@@ -1,0 +1,101 @@
+goal,food_type,budget,calories,breakfast,lunch,dinner,snacks
+1,1,80,1855,Oats + milk,Rice + chole,Grilled chicken,Sprouts
+1,1,80,2614,Idli + sambar,Chicken biryani,Curd rice,Cucumber slices
+1,1,200,1847,Paneer paratha,Lemon rice,2 eggs + salad,Boiled corn
+0,0,220,3010,2 boiled eggs + toast,Rice + rajma,Grilled chicken,Fruit bowl
+0,0,150,2295,Upma + chutney,Chicken biryani,Chapati + chicken,Fruit salad
+1,0,80,2759,Paneer sandwich,Chicken curry + rice,Paneer curry,Peanut chikki
+0,1,250,1988,2 boiled eggs + toast,Chicken curry + rice,Egg rice,Peanut chikki
+1,0,80,3035,2 boiled eggs + toast,Rice + fish curry,Paneer + roti,Fruit bowl
+0,1,100,2766,Egg dosa,Chapati + dal,Tomato soup,Peanut chikki
+1,1,80,2593,2 boiled eggs + toast,Chapati + dal,Paneer + roti,Boiled corn
+0,1,120,2714,Bread + omelette,Lemon rice,Paneer + roti,Cucumber slices
+0,0,120,1641,Poha + peanuts,Lemon rice,Paneer + roti,Roasted chana
+0,1,120,1504,Egg dosa,Dal + rice,Curd rice,Roasted chana
+1,1,120,2437,4 eggs + milk,200g rice + dal,2 eggs + salad,Fruit bowl
+1,1,80,1540,Idli + sambar,Rice + sambar,Salad + eggs,Fruit salad
+1,0,80,2782,Oats + milk,200g rice + dal,Curd rice,Milk + nuts
+1,1,80,1886,Oats + milk,Chicken biryani,Grilled chicken,Banana
+1,0,80,1533,Oats + milk,Dal + rice,Egg curry + roti,Sprouts
+1,1,250,2063,Oats + banana,Vegetable pulao,Vegetable soup,Roasted chana
+1,1,80,3139,Egg dosa,Chicken curry + rice,2 eggs + salad,Protein shake
+1,0,200,1533,Oats + banana,Chicken curry + rice,Vegetable soup,Roasted chana
+0,1,150,2712,Upma + chutney,Lemon rice,2 eggs + salad,Fruit salad
+1,0,150,2851,4 eggs + milk,Chicken curry + rice,Egg curry + roti,Peanut chikki
+0,1,150,2928,Paneer paratha,300g rice + chicken,Salad + eggs,Cucumber slices
+0,0,200,1820,Oats + banana,Dal + rice,Grilled chicken,Fruit salad
+0,0,80,2455,Paneer paratha,Chicken curry + rice,Chicken roll,Protein bar
+0,0,120,2631,4 eggs + milk,Lemon rice,Salad + eggs,Boiled corn
+1,1,150,2774,Upma + chutney,Lemon rice,Egg curry + roti,Fruit salad
+1,0,250,2678,Oats + banana,Rice + fish curry,Paneer + roti,Banana
+1,1,120,2547,Oats + milk,Chicken curry + rice,Egg curry + roti,Roasted peanuts
+0,0,180,1977,Upma + chutney,Rice + fish curry,Vegetable soup,Fruit bowl
+1,0,150,2323,Oats + milk,300g rice + chicken,Chapati + chicken,Roasted peanuts
+1,1,200,2646,Paneer paratha,300g rice + chicken,Chapati + chicken,Roasted chana
+1,1,250,2510,2 boiled eggs + toast,Dal + rice,Egg curry + roti,Fruit salad
+0,0,200,1716,4 eggs + milk,Chicken curry + rice,Paneer curry,Sprouts
+1,1,120,3050,2 boiled eggs + toast,300g rice + chicken,Chapati + chicken,Fruits
+1,1,100,2047,2 boiled eggs + toast,Dal + rice,Egg rice,Peanut chikki
+1,1,120,2949,3 eggs + 2 chapati,Chicken biryani,Grilled chicken,Banana
+1,1,150,1613,2 boiled eggs + toast,Rice + fish curry,Curd rice,Milk + nuts
+1,1,250,2360,Upma + chutney,Rice + chole,Chicken roll,Peanut chikki
+1,0,220,3130,Oats + milk,300g rice + chicken,Egg curry + roti,Milk + nuts
+1,1,150,3081,Poha + peanuts,300g rice + chicken,2 eggs + salad,Fruit bowl
+0,1,120,2457,Egg dosa,Rice + sambar,Curd rice,Roasted chana
+0,1,180,2797,Poha + peanuts,Rice + fish curry,Curd rice,Sprouts
+1,0,220,2088,4 eggs + milk,Chicken curry + rice,2 eggs + salad,Sprouts
+0,0,250,2511,Oats + banana,Rice + chole,Chicken roll,Peanut chikki
+0,1,220,3197,Idli + sambar,Lemon rice,2 eggs + salad,Milk + nuts
+0,1,220,1818,Bread + omelette,300g rice + chicken,Grilled chicken,Roasted chana
+1,0,200,2323,Oats + milk,300g rice + chicken,Paneer curry,Protein bar
+1,1,180,2962,Paneer paratha,Vegetable pulao,Egg rice,Milk + nuts
+1,0,180,1652,Idli + sambar,200g rice + dal,Paneer curry,Protein bar
+0,0,220,3055,Bread + omelette,200g rice + dal,Curd rice,Fruit bowl
+0,0,200,2986,3 eggs + 2 chapati,Chapati + dal,Paneer curry,Cucumber slices
+0,0,150,2264,Bread + omelette,Dal + rice,Salad + eggs,Fruit salad
+1,1,100,1956,4 eggs + milk,Rice + sambar,Tomato soup,Sprouts
+0,0,250,2267,Bread + omelette,300g rice + chicken,Salad + eggs,Protein shake
+1,0,220,1649,Oats + milk,Chapati + dal,Vegetable soup,Cucumber slices
+1,1,250,3083,Upma + chutney,Rice + fish curry,Egg rice,Sprouts
+0,0,200,1846,Bread + omelette,Rice + chole,Salad + eggs,Roasted peanuts
+0,0,150,1694,Oats + banana,Rice + sambar,Egg curry + roti,Banana
+1,0,150,1550,Oats + milk,Rice + fish curry,Paneer curry,Boiled corn
+1,1,180,2927,3 eggs + 2 chapati,Rice + rajma,2 eggs + salad,Protein bar
+1,1,120,1599,Upma + chutney,Chicken biryani,Salad + eggs,Protein bar
+0,1,200,1849,Upma + chutney,Rice + rajma,Chapati + chicken,Roasted peanuts
+1,1,220,2678,Oats + milk,200g rice + dal,Curd rice,Banana
+0,0,220,2025,Oats + milk,Rice + rajma,Egg rice,Peanut chikki
+0,1,100,2117,Oats + milk,Chicken biryani,Tomato soup,Milk + nuts
+0,0,250,2651,3 eggs + 2 chapati,Chicken curry + rice,Vegetable soup,Peanut chikki
+0,1,200,2849,Egg dosa,Rice + fish curry,Grilled chicken,Fruit bowl
+0,1,100,1905,Oats + banana,Dal + rice,Egg rice,Boiled corn
+1,1,100,2797,Egg dosa,Chicken curry + rice,2 eggs + salad,Protein bar
+1,0,80,2755,Poha + peanuts,Chapati + dal,Salad + eggs,Fruit bowl
+1,1,200,3094,Upma + chutney,200g rice + dal,Egg curry + roti,Protein shake
+1,0,200,1668,Bread + omelette,300g rice + chicken,Curd rice,Protein bar
+0,1,250,3045,Bread + omelette,Rice + sambar,Salad + eggs,Roasted peanuts
+0,0,180,1647,Poha + peanuts,Rice + rajma,Egg rice,Boiled corn
+0,0,200,2794,Paneer paratha,Dal + rice,Curd rice,Banana
+0,0,80,2267,Oats + banana,Rice + rajma,Grilled chicken,Roasted peanuts
+1,1,250,2411,4 eggs + milk,Lemon rice,Vegetable soup,Roasted peanuts
+1,1,220,3055,Poha + peanuts,Lemon rice,Salad + eggs,Protein bar
+0,0,250,2376,Oats + banana,Chicken curry + rice,Egg curry + roti,Protein shake
+1,0,100,1638,Upma + chutney,Rice + sambar,Chapati + chicken,Sprouts
+1,0,220,1619,Oats + milk,Dal + rice,Paneer + roti,Fruit salad
+0,0,150,2446,Paneer paratha,Lemon rice,Paneer curry,Peanut chikki
+0,0,250,2473,Egg dosa,Chicken curry + rice,Paneer curry,Protein bar
+1,1,150,2197,Bread + omelette,Dal + rice,Grilled chicken,Sprouts
+1,0,80,2396,Egg dosa,Dal + rice,Egg rice,Boiled corn
+1,1,250,2503,Upma + chutney,Rice + fish curry,Chapati + chicken,Protein shake
+1,1,180,1822,Poha + peanuts,Rice + fish curry,Salad + eggs,Protein bar
+0,0,250,2104,3 eggs + 2 chapati,Lemon rice,Chapati + chicken,Protein bar
+1,0,200,3043,Upma + chutney,Rice + rajma,Grilled chicken,Cucumber slices
+0,0,220,2592,Egg dosa,300g rice + chicken,Paneer + roti,Fruit bowl
+1,0,220,1810,3 eggs + 2 chapati,Rice + chole,Egg curry + roti,Fruits
+1,0,200,1650,Poha + peanuts,Rice + sambar,Egg rice,Sprouts
+1,0,250,2209,Idli + sambar,Chapati + dal,Vegetable soup,Boiled corn
+0,0,80,2417,Poha + peanuts,Lemon rice,Paneer curry,Protein shake
+0,1,100,2327,4 eggs + milk,Rice + rajma,Egg curry + roti,Fruit salad
+0,1,220,3161,4 eggs + milk,Vegetable pulao,Egg rice,Milk + nuts
+1,1,80,2056,Oats + banana,Dal + rice,Paneer + roti,Fruit bowl
+0,1,80,2194,Paneer sandwich,Rice + fish curry,Chapati + chicken,Sprouts

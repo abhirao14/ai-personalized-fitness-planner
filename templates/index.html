@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Fitness Planner</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🔥 AI Personalized Fitness Planner</h1>
+    <p class="subtitle">Choose your goal & get smart recommendations</p>
+
+    <form action="/predict" method="post">
+
+        <div class="input-group">
+            <input type="number" name="age" placeholder="Age" required>
+            <input type="number" name="weight" placeholder="Weight (kg)" required>
+            <input type="number" name="height" placeholder="Height (cm)" required>
+        </div>
+
+        <div class="input-group">
+            <select name="gender">
+                <option value="1">Male</option>
+                <option value="0">Female</option>
+            </select>
+
+            <select name="activity">
+                <option value="0">Low Activity</option>
+                <option value="1">Moderate Activity</option>
+                <option value="2">High Activity</option>
+            </select>
+        </div>
+
+        <div class="goal-section">
+            <label>Select Goal:</label>
+            <select name="goal">
+                <option value="0">🔥 Fat Loss (Lean)</option>
+                <option value="1">💪 Muscle Gain (Bulk)</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <input type="number" name="budget" placeholder="Daily Budget ₹" required>
+
+            <select name="food_type">
+                <option value="0">Vegetarian</option>
+                <option value="1">Non-Vegetarian</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <select name="time">
+                <option value="20">20 mins</option>
+                <option value="30">30 mins</option>
+                <option value="45">45 mins</option>
+                <option value="60">60 mins</option>
+            </select>
+
+            <select name="fitness">
+                <option value="0">Beginner</option>
+                <option value="1">Intermediate</option>
+                <option value="2">Advanced</option>
+            </select>
+        </div>
+
+        <button type="submit" class="btn">Generate Plan 🚀</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
